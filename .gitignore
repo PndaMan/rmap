@@ -1,0 +1,22 @@
+/target
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scan output files
+*.json
+*.xml
+*.csv
+!Cargo.toml
+
+# Environment
+.env
+.env.*
